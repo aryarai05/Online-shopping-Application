@@ -1,36 +1,18 @@
 
-# Online Shopping Application
+## User Registration Module
 
-## Project Objective
-The main objective of this project is to develop an online shopping application that allows users to browse products, register accounts, add products to their shopping cart, and make secure online payments.
+The User Registration module allows new customers to create their accounts on the online shopping platform.
 
-## Major Features
+### Features
 
-1. User Registration and Login
-   - Users can create an account and log in securely.
+1. Enter full name.
+2. Enter email address.
+3. Create a secure password.
+4. Validate user information.
+5. Register a new account.
+6. Store user information securely.
 
-2. Product Browsing
-   - Users can view available products and their details.
-
-3. Product Search
-   - Users can search products by name and category.
-
-4. Shopping Cart Management
-   - Users can add, remove, and update products in their cart.
-
-5. Secure Payment Gateway
-   - Users can make secure online payments.
-
-6. Order Tracking
-   - Users can view their order status and purchase history.
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- React
-- Node.js
-- MongoDB
-
-## Project Description
-The Online Shopping Application provides a convenient platform for customers to purchase products online. It simplifies shopping through product browsing, cart management, secure payments, and order tracking.
+### Benefits
+- Easy account creation.
+- Secure user authentication.
+- Personalized shopping experience.
